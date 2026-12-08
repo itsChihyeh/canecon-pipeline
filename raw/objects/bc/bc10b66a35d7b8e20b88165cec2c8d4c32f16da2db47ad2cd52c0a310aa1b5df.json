@@ -1,0 +1,172 @@
+{
+    "terms": {
+        "url": "https://www.bankofcanada.ca/terms/"
+    },
+    "seriesDetail": {
+        "BD.CDN.10YR.DQ.YLD": {
+            "label": "Benchmark bond yield, 10-year",
+            "description": "The yield on the Government of Canada 10-year benchmark bond. This series represents the prevailing market interest rate for the 10-year Government of Canada bond and is used as a reference for financial market analysis and reporting.",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "daily",
+            "metadata": {
+                "unit": "Percent",
+                "source": "CanDeal Data and Analytics (CanDeal DNA)",
+                "frequency": "Business daily",
+                "source_notes": "Benchmark yield data is proprietary to CanDeal and/or its licensors and is made available for reference purposes only. Commercial use, redistribution, or other reuse is not authorized by the Bank and requires any necessary permissions from CanDeal and/or its licensors."
+            }
+        },
+        "BD.CDN.2YR.DQ.YLD": {
+            "label": "Benchmark bond yield, 2-year",
+            "description": "The yield on the Government of Canada 2-year benchmark bond. This series reflects the prevailing interest rate for the 2-year term and is used to monitor short-term government borrowing costs.",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "daily",
+            "metadata": {
+                "unit": "Percent",
+                "source": "CanDeal Data and Analytics (CanDeal DNA)",
+                "frequency": "Business daily",
+                "source_notes": "Benchmark yield data is proprietary to CanDeal and/or its licensors and is made available for reference purposes only. Commercial use, redistribution, or other reuse is not authorized by the Bank and requires any necessary permissions from CanDeal and/or its licensors."
+            }
+        },
+        "V39079": {
+            "label": "Target for the overnight rate (business daily)",
+            "description": "Also called the policy interest rate, the average rate that the Bank of Canada wants to see in the market for overnight money market financing. (V39079)",
+            "dimension": {
+                "key": "d",
+                "name": "Date"
+            },
+            "dateFormat": "daily",
+            "metadata": {
+                "unit": "Percent",
+                "frequency": "Business daily"
+            }
+        }
+    },
+    "observations": [
+        {
+            "d": "2026-11-23",
+            "V39079": {
+                "v": "2.50"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.21"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.68"
+            }
+        },
+        {
+            "d": "2026-11-24",
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.24"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.67"
+            },
+            "V39079": {
+                "v": "2.50"
+            }
+        },
+        {
+            "d": "2026-11-25",
+            "V39079": {
+                "v": "2.50"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.65"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.24"
+            }
+        },
+        {
+            "d": "2026-11-26",
+            "V39079": {
+                "v": "2.50"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.23"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.64"
+            }
+        },
+        {
+            "d": "2026-11-27",
+            "V39079": {
+                "v": "2.50"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.27"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.69"
+            }
+        },
+        {
+            "d": "2026-11-30",
+            "V39079": {
+                "v": "2.50"
+            },
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.70"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.30"
+            }
+        },
+        {
+            "d": "2026-12-01",
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.79"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.39"
+            },
+            "V39079": {
+                "v": "2.50"
+            }
+        },
+        {
+            "d": "2026-12-02",
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.84"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.44"
+            },
+            "V39079": {
+                "v": "2.50"
+            }
+        },
+        {
+            "d": "2026-12-03",
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.84"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.45"
+            },
+            "V39079": {
+                "v": "2.50"
+            }
+        },
+        {
+            "d": "2026-12-04",
+            "BD.CDN.10YR.DQ.YLD": {
+                "v": "3.77"
+            },
+            "BD.CDN.2YR.DQ.YLD": {
+                "v": "3.38"
+            },
+            "V39079": {
+                "v": "2.50"
+            }
+        }
+    ]
+}
