@@ -49,3 +49,4 @@
 {"finished_at": "2026-12-17T18:40:17Z", "for_dates": ["2026-12-17"], "kind": "daily", "n_ok": 3, "n_requests": 3, "run_id": "2026-12-17T18:40:15Z_9028b953", "started_at": "2026-12-17T18:40:15Z", "status": "success"}
 {"finished_at": "2026-12-18T18:25:51Z", "for_dates": ["2026-12-18"], "kind": "daily", "n_ok": 3, "n_requests": 3, "run_id": "2026-12-18T18:25:49Z_e789eeea", "started_at": "2026-12-18T18:25:49Z", "status": "success"}
 {"finished_at": "2026-12-19T17:56:29Z", "for_dates": ["2026-12-19"], "kind": "daily", "n_ok": 3, "n_requests": 3, "run_id": "2026-12-19T17:56:28Z_f907a65b", "started_at": "2026-12-19T17:56:28Z", "status": "success"}
+{"finished_at": "2026-12-20T17:57:27Z", "for_dates": ["2026-12-20"], "kind": "daily", "n_ok": 3, "n_requests": 3, "run_id": "2026-12-20T17:57:25Z_2d8c2407", "started_at": "2026-12-20T17:57:25Z", "status": "success"}
